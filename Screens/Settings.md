@@ -12,3 +12,4 @@ The settings screen allows the user to change various settings in the app
 
 # Issues
 - [ ] refactor distance units to have things for speed, far distances and short distances #newFeature  ⏫  
+- [ ] add setting for start of week ⏬  #newFeature 

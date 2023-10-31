@@ -150,13 +150,13 @@
   },
   "active": "ae93a20b0bd4d1cb",
   "lastOpenFiles": [
-    "Screens/Ride List.md",
-    "Screens/Ride Detail View.md",
     "Health Engine.md",
+    "Screens/Ride Detail View.md",
+    "Screens/Ride List.md",
+    "Screens/Settings.md",
+    "Screens/Home Screen.md",
     "Issues.md",
     "Home.md",
-    "Screens/Trends.md",
-    "Screens/Settings.md",
-    "Screens/Home Screen.md"
+    "Screens/Trends.md"
   ]
 }

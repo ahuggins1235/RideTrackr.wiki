@@ -1,3 +1,8 @@
+
+# General things to do 
+- [ ] try removing the shadow from the app icon 🔽 #misc
+- [ ] investigate testing 🔺 📅 2023-11-01  #misc 
+
 # Bugs
 ```tasks
 tags include bug
