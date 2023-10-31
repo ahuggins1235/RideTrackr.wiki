@@ -4,47 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "335be436b657919e",
+        "id": "f1524941d3feec95",
         "type": "tabs",
         "children": [
           {
-            "id": "55c412c1c826b969",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "951a1ae9e94a13fd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Screens/Trends.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c0c2695698279a9b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Screens/Trends.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "f134f06ea83111d4",
+            "id": "ae93a20b0bd4d1cb",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -54,21 +18,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "a574942e849e57da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Health Engine.md",
-                "mode": "source",
-                "source": false
-              }
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,15 +148,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f134f06ea83111d4",
+  "active": "ae93a20b0bd4d1cb",
   "lastOpenFiles": [
+    "Screens/Ride List.md",
+    "Screens/Ride Detail View.md",
+    "Health Engine.md",
+    "Issues.md",
     "Home.md",
     "Screens/Trends.md",
     "Screens/Settings.md",
-    "Screens/Ride List.md",
-    "Screens/Ride Detail View.md",
-    "Screens/Home Screen.md",
-    "Issues.md",
-    "Health Engine.md"
+    "Screens/Home Screen.md"
   ]
 }
