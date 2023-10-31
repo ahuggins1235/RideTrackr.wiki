@@ -8,3 +8,9 @@ tags:
 - the user can narrow down the time period of rides they are viewing
 	- they can use a date picker to select a start and end date to filter based on
 - The user can sort based on different parameters such as duration, distance or energy burned
+
+# Issues
+- [ ] handle no rides being found for each section (either a message saying no rides or just dont display the section) 🔼 #newFeature 
+- [ ] add map preview to each ride preview 🔼  #newFeature 
+- [ ] implement date filtering 🔼 #newFeature 
+- [ ] implement property sorting 🔽  #newFeature 
