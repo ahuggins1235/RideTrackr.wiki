@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1694674981910,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Summary Notes/QCD210 Blue Article Notes.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Summary Notes/QCD210 Green Article Notes.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Summary Notes/QCD210 Orange Article Notes.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Summary Notes/QCD210 Yellow Article Notes.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Literature Review/QCD210 Article 1.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Literature Review/QCD210 Article 2.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Literature Review/QCD210 Article 3.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1694674927170,
+          "path": "QCD210/Summary Notes/QCD210 Summary Notes.md"
+        }
+      ],
+      "title": "QCD210 Articles"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "87c011b1aeebfcf5",
+    "type": "split",
+    "children": [
+      {
+        "id": "500253ba20b09d74",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "605044f211b6c92e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RideTrackr/RideTrackr.wiki/Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "729017f6ffcfc936",
+    "type": "split",
+    "children": [
+      {
+        "id": "c46b3508a3abb9c6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc5a8a4b7362e72d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "cebdb45f51a0314a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "c6556cc597959a3b",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          },
+          {
+            "id": "62eaf7fc1b2ed1ec",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 270.5
+  },
+  "right": {
+    "id": "f5e014ab4301b4d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "a220d03c995954bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2819067edb964c0f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RideTrackr/RideTrackr.wiki/Home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "2ceee0acf5c88534",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "RideTrackr/RideTrackr.wiki/Home.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "5bb07b1a0d834352",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "6bf56612db208e5b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RideTrackr/RideTrackr.wiki/Home.md"
+              }
+            }
+          },
+          {
+            "id": "565d2a68c5395a50",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {}
+            }
+          },
+          {
+            "id": "c76a5688b829d935",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency"
+              }
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "dc5a8a4b7362e72d",
+  "lastOpenFiles": [
+    "RideTrackr/RideTrackr.wiki/Screens",
+    "RideTrackr/Issues.md",
+    "RideTrackr/RideTrackr.wiki/Home.md",
+    "RideTrackr/RideTrackr.wiki",
+    "ITD103/Design Challenge 2/Andrew_Huggins_ITD103_DC2_CraigKerwin.pdf",
+    "ITD103/Design Challenge 2/ITD103 DC2 Activity Diagram (Simplified).drawio.png",
+    "ITD103/Design Challenge 2/ITD103 DC2 Class Diagram.png",
+    "ITD103/Design Challenge 2/ITD103 DC2 Use Case Diagram.png",
+    "ITD103/Design Challenge 2/~$D103 2023c2 Assessment Task 3 - Assessment Task Sheet & Rubric - DC2.docx",
+    "ITD103/Weekly Notes/ITD103 Week 10.md",
+    "ITD103/Weekly Notes/ITD103 Week 11.md",
+    "QCD210/Weekly Notes/QCD210 Week 13 Notes.md",
+    "QCD210/Weekly Notes/QCD210 Week 12 Notes.md",
+    "QCD210/Literature Review/QCD210 Literature Review.md",
+    "QCD210/Summary Notes/QCD210 Green Article Notes.md",
+    "QCD210/Summary Notes/QCD210 Summary Notes.md",
+    "QCD210/Weekly Notes/Assets/~$ek 12 Sample AB Entry.docx",
+    "ITD103/Weekly Notes/ITD103 Week 9.md",
+    "QCD210/Weekly Notes/Assets/CleanShot 2023-10-16 at 13.28.36@2x.png",
+    "QCD210/Weekly Notes/Assets/CleanShot 2023-10-16 at 13.28.13@2x.png",
+    "QCD210/Weekly Notes/Assets/QCD210 Week 11 Workshop CTP2_23 FINAL.pptx",
+    "QCD210/Weekly Notes/Assets/CleanShot 2023-10-16 at 12.56.58@2x.png",
+    "QCD210/Weekly Notes/Assets/CleanShot 2023-10-16 at 12.48.07@2x.png",
+    "QCD210/Weekly Notes/Assets/~$QCD210 Week 12 Workshop CTP2_23 FINAL.pptx",
+    "QCD210/Weekly Notes/Assets/Week 12 Sample AB Entry.docx",
+    "QCD210/Weekly Notes/Assets/QCD210 Week 12 Workshop CTP2_23 FINAL.pptx",
+    "QCD210/Group Discussion/QCD210 Group Disscussion.md",
+    "QCD210/Literature Review/QCD210 Article 2.md",
+    "QCD210/Literature Review/QCD210 Article 1.md",
+    "ITD103/Design Challenge 2/ITD103 DC2 Activity Diagram (Simplified).drawio",
+    "ITD103/Design Challenge 2/ITD103 DC2 Activity Diagram copy.drawio",
+    "ITD103/Design Challenge 2/ITD103 Design Challenge 2.md",
+    "ITD103/Design Challenge 2/Assets/CleanShot 2023-10-10 at 19.28.30@2x.png",
+    "ITD103/Weekly Notes/Assets/Pasted image 20231010132350.png",
+    "ITD103/Weekly Notes/Assets/Pasted image 20231010132144.png",
+    "QCD210/Literature Review/QCD210 Article 3.md",
+    "QCD210/Weekly Notes/QCD210 Week 10 Notes.md",
+    "ITD121/ITD121 Week 9 Notes.md",
+    "QCD210/Weekly Notes/QCD210 Week 8 Notes.md",
+    "ITD103/Weekly Notes/ITD103 Week 8.md",
+    "ITD103/Weekly Notes/ITD103 Week 7.md",
+    "QCD210/Summary Notes/QCD210 Blue Article Notes.md",
+    "QCD210/Weekly Notes/QCD210 Week 9 Notes.md",
+    "QCD210/Summary Notes/QCD210 Yellow Article Notes.md",
+    "QCD210/Summary Notes/QCD210 Orange Article Notes.md",
+    "ITD103/ITD103 Week 8.md",
+    "Untitled.canvas"
+  ]
+}

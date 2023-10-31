@@ -1,0 +1,9 @@
+{
+  "readableLineLength": true,
+  "spellcheck": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./Assets",
+  "showUnsupportedFiles": true,
+  "showLineNumber": false,
+  "rightToLeft": false
+}
