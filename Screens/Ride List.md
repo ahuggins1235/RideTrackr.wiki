@@ -10,7 +10,7 @@ tags:
 - The user can sort based on different parameters such as duration, distance or energy burned
 
 # Issues
-- [ ] handle no rides being found for each section (either a message saying no rides or just dont display the section) 🔼 #newFeature 
+- [x] handle no rides being found for each section (either a message saying no rides or just dont display the section) #newFeature 🔼 ✅ 2023-11-01
 - [ ] add map preview to each ride preview 🔼  #newFeature 
 - [ ] implement date filtering 🔼 #newFeature 
 - [ ] implement property sorting 🔽  #newFeature 

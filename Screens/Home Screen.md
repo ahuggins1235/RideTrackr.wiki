@@ -17,7 +17,7 @@ The home screen is the initial starting place for the app.
 
 
 # Issues
-- [ ] recent ride previews should potentially have a map preview of the route 🔽 #newFeature 
+- [x] recent ride previews should potentially have a map preview of the route #newFeature 🔽 ✅ 2023-11-01
 - [ ] make arrow animation on last ride preview more prominent and based on direction of the arrow 🔽 #tweak 
 - [ ] arrows in large ride preview sometimes do not display the correct direction when value is close to zero 🔼 #bug 
 - [ ] change the styling of the large ride preview to have less shadows an a more prominent background 🔼  #tweak  

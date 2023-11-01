@@ -22,7 +22,7 @@ The ride detail view shows the user all relevant information about a ride
 
 # Issues
 - [ ] sharing images of rides ⏫  #newFeature 
-- [ ] make it more visually obvious that there is stuff to scroll down for because there is currently no indication ⏫ #tweak 
+- [x] make it more visually obvious that there is stuff to scroll down for because there is currently no indication #tweak ⏫ ✅ 2023-11-01
 - [ ] support unit preferences in the graphs (speed and altitude) 🔼  #newFeature 
 - [ ] support segments 🔽 #newFeature 
 - [ ] support heart rate zones 🔼  #newFeature 

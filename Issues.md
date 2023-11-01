@@ -1,18 +1,21 @@
 
 # General things to do 
-- [ ] try removing the shadow from the app icon 🔽 #misc
-- [ ] investigate testing 🔺 📅 2023-11-01  #misc 
-
+- [x] try removing the shadow from the app icon #misc 🔽 ✅ 2023-11-01
+- [x] investigate testing #misc 🔺 📅 2023-11-01 ✅ 2023-11-01
+- [ ] find new accent colour ⏫ #tweak 
+Old accent colour #EA5753
 # Bugs
 ```tasks
 tags include bug
 sort by priority
+status.type is not done
 ```
 
 # Performance
 ```tasks
 tags include performance
 sort by priority
+status.type is not done
 ```
 
 # Tweaks
@@ -20,10 +23,12 @@ sort by priority
 ```tasks
 tag includes tweak
 sort by priority
+status.type is not done
 ```
 
 # Features
 ```tasks
 tag include newFeature
 sort by priority
+status.type is not done
 ```
