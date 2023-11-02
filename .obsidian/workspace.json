@@ -48,7 +48,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#visualTweak",
+                "query": "tag:#EA5753",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -65,7 +65,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -148,7 +149,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ae93a20b0bd4d1cb",
+  "active": "838e7e2df314b92e",
   "lastOpenFiles": [
     "Health Engine.md",
     "Screens/Ride Detail View.md",

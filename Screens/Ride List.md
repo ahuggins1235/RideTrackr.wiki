@@ -11,7 +11,7 @@ tags:
 
 # Issues
 - [x] handle no rides being found for each section (either a message saying no rides or just dont display the section) #newFeature 🔼 ✅ 2023-11-01
-- [ ] add map preview to each ride preview 🔼  #newFeature 
+- [x] add map preview to each ride preview #newFeature 🔼 ✅ 2023-11-02
 - [ ] implement date filtering 🔼 #newFeature 
 - [ ] implement property sorting 🔽  #newFeature 
 - [ ] implement loading extra rides so we dont have to get all rides at once when the app opens ⏫ #performance 
