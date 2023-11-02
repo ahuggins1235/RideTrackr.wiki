@@ -1,9 +1,12 @@
 
 # General things to do 
+- [ ] migrate fully to swiftdata for all the rides references #newFeature 
+- [ ] fix broken stats graph #bug 
+- [ ] fix value transforming for CLLocation array #bug 
 - [x] try removing the shadow from the app icon #misc 🔽 ✅ 2023-11-01
 - [x] investigate testing #misc 🔺 📅 2023-11-01 ✅ 2023-11-01
 - [ ] find new accent colour ⏫ #tweak 
-Old accent colour #EA5753
+		Old accent colour #EA5753
 # Bugs
 ```tasks
 tags include bug
