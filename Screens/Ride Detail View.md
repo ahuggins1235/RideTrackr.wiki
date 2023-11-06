@@ -26,3 +26,4 @@ The ride detail view shows the user all relevant information about a ride
 - [ ] support unit preferences in the graphs (speed and altitude) 🔼  #newFeature 
 - [ ] support segments 🔽 #newFeature 
 - [ ] support heart rate zones 🔼  #newFeature 
+- [ ] add weather data 🔽 #newFeature 
