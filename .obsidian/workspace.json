@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Screens/Ride Detail View.md",
+                "file": "Issues.md",
                 "mode": "source",
                 "source": false
               }
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Screens/Ride Detail View.md",
+                "file": "Issues.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Screens/Ride Detail View.md",
+                "file": "Issues.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Screens/Ride Detail View.md"
+                "file": "Issues.md"
               }
             }
           }
@@ -151,9 +151,9 @@
   },
   "active": "ae93a20b0bd4d1cb",
   "lastOpenFiles": [
+    "Screens/Ride Detail View.md",
     "Issues.md",
     "Health Engine.md",
-    "Screens/Ride Detail View.md",
     "Screens/Ride List.md",
     "Screens/Settings.md",
     "Screens/Home Screen.md",

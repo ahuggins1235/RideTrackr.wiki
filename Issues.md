@@ -7,6 +7,7 @@
 - [x] investigate testing #misc 🔺 📅 2023-11-01 ✅ 2023-11-01
 - [ ] find new accent colour ⏫ #tweak 
 		Old accent colour #EA5753
+sort arrays!!!
 # Bugs
 ```tasks
 tags include bug
