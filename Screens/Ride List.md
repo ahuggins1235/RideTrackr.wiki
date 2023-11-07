@@ -14,4 +14,4 @@ tags:
 - [x] add map preview to each ride preview #newFeature 🔼 ✅ 2023-11-02
 - [ ] implement date filtering 🔼 #newFeature 
 - [ ] implement property sorting 🔽  #newFeature 
-- [ ] implement loading extra rides so we dont have to get all rides at once when the app opens ⏫ #performance 
+- [x] implement loading extra rides so we dont have to get all rides at once when the app opens #performance ⏫ ✅ 2023-11-07
