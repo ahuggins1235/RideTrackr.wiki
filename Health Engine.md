@@ -7,6 +7,6 @@ The health engine is responsible for interfacing with HealthKit to supply the re
 # Issues
 - [x] The loading healthkit screen should have "HealthKit" be capitalised #tweak 🔽 ✅ 2023-11-02
 - [x] initial loading is slow. Optimisation should be investigated #performance 🔼 ✅ 2023-11-07
-- [ ] health engine should be able to detect new rides and update accordingly #newFeature 🔼  
+- [ ] health engine should be able to detect new rides and update accordingly in the background #newFeature 🔼  
 - [x] handle healthkit authorisation failing #newFeature 🔼 ✅ 2023-11-01
 - [ ] refactor and rewrite to clean up and stream line #performance ⏫
