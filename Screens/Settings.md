@@ -11,5 +11,5 @@ The settings screen allows the user to change various settings in the app
 	- energy
 
 # Issues
-- [ ] refactor distance units to have things for speed, far distances and short distances #newFeature  ⏫  
+- [x] refactor distance units to have things for speed, far distances and short distances #newFeature ⏫ ✅ 2023-11-08
 - [ ] add setting for start of week ⏬  #newFeature 
