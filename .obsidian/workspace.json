@@ -18,8 +18,19 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "40f6bcd4753c7180",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.4.16"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -149,7 +160,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ae93a20b0bd4d1cb",
+  "active": "40f6bcd4753c7180",
   "lastOpenFiles": [
     "Health Engine.md",
     "Issues.md",
