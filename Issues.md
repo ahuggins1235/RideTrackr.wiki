@@ -5,8 +5,10 @@
 - [x] fix value transforming for CLLocation array #bug ✅ 2023-11-06
 - [x] try removing the shadow from the app icon #misc 🔽 ✅ 2023-11-01
 - [x] investigate testing #misc 🔺 📅 2023-11-01 ✅ 2023-11-01
+- [ ] add notification support for new rides #newFeature 
 - [x] find new accent colour #tweak ⏫ ✅ 2023-11-07
 		Old accent colour #EA5753
+
 # Bugs
 ```tasks
 tags include bug
