@@ -18,3 +18,4 @@ The trends screen displays the trends over time for various stats
 - [ ] fix laggy animations in graph when switching timeframes with lots of values #performance 🔽 
 - [ ] rethink how the graphs display data ⏫ #newFeature 
 - [ ] Total distance ridden and overall 🔽 #newFeature 
+- [ ] When there’s no data the app crashes (possibly an index out of range exception?) #bug 🔽 
